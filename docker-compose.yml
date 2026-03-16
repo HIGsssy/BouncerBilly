@@ -1,0 +1,12 @@
+services:
+  bouncer-billy:
+    build: .
+    container_name: bouncer-billy
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - bouncer-data:/app/data
+
+volumes:
+  bouncer-data:
