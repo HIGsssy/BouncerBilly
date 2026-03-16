@@ -1,0 +1,13 @@
+{
+  "gates": [
+    {
+      "key": "mature",
+      "label": "Chatbot and Image Generation Channel Access",
+      "roleId": "$MATURE_ROLE_ID",
+      "displayChannelId": "$ACCESS_CHANNEL_ID",
+      "buttonText": "I Agree",
+      "disclaimerTitle": "🔞 Mature Content Access To Image generation and Cherry's House",
+      "disclaimerText": "These channels contain discussions or content that may include mature themes, strong language, and sensitive topics.\n\nBy clicking the button below, you confirm that you are of appropriate age and accept responsibility for the content you may encounter.\n\n Please be sure that you are comfortable with this type of content before proceeding.\n\n If you have any concerns or questions, feel free to reach out to the moderators."
+    }
+  ]
+}
